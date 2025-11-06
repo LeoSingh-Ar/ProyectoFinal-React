@@ -1,0 +1,76 @@
+/* Caja blanca que encierra todo el contenido */
+.dashboard{
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgb(149, 201, 214);
+  max-width: 1900px;
+ margin-top: 10px;
+}
+.dashboard-header{
+  color: #000;
+}
+.dashboard-header  {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: normal;
+  color: #003366;
+}
+
+.dashboard-fila.vertical {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dashboard-col.fullwidth {
+  width: 100%;
+  max-width: 1500px; /* Podés ajustar este valor según lo angosto que lo quieras */
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.tarjetas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tarjeta {
+  background-color: rgb(149, 201, 214);
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.barra-disponibilidad {
+  margin-bottom: 20px;
+  margin-top: 10px;
+  color: rgb(0, 0, 0);
+}
+
+.barra-contenedor {
+  background-color: #000000;
+  height: 45px;
+  border-radius: 12px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.barra-disponible {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: green;
+  color: rgb(255, 255, 255);
+  height: 100%;
+}
+
+.barra-no-disponible {
+  background-color: red;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  height: 100%;
+}

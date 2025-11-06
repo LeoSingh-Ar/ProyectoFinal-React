@@ -1,0 +1,13 @@
+.footer {
+  background-color:rgb(54, 1, 10);
+  font-size: 1rem;
+  margin-top: 3rem;
+}
+
+.footer a {
+  transition: transform 0.2s ease;
+}
+
+.footer a:hover {
+  transform: scale(1.2);
+}

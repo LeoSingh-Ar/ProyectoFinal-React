@@ -1,0 +1,28 @@
+.carrusel-section {
+  margin-top: 1rem;
+  width: 100%;
+  display: flex;
+  justify-content: center; 
+}
+
+#miCarousel {
+  width: 70%;             
+}
+.imageC {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: contain;     
+  object-position: center;
+}
+
+
+@media (max-width: 768px) {
+  .imageC {
+    max-height: 300px;
+  }
+
+  .imageC {
+    max-height: 300px;
+  }
+}

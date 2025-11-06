@@ -1,0 +1,46 @@
+.boton-pdf {
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: rgb(149, 201, 214);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.dashboard-layout {
+  display: grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.col-izquierda, .col-derecha {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tarjeta {
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #1c1c1c;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+}
+
+.titulo-tarjeta {
+  color: rgb(0, 0, 0);
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.titulo-tarjetaF{
+  color: rgb(0, 0, 0);
+}
+
+.grafico-centro {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+
+}
